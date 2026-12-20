@@ -22,7 +22,7 @@ SiteClone lädt eine Seite in einem eingebauten Browser (WebView2), zeigt dir so
 
 ## Installation
 
-1. **`build.bat`** unter [Releases](https://github.com/DEIN-NAME/SiteClone/releases/latest) herunterladen
+1. **`build.bat`** unter [Releases](https://github.com/basler1337/SiteClone/releases) herunterladen
 2. Einen neuen, leeren Ordner erstellen (z. B. `SiteClone`) und die `build.bat` hineinziehen
 3. Die Datei im Ordner doppelklicken, um SiteClone zu installieren
 4. Falls Windows warnt („Unbekannter Herausgeber“): *Weitere Informationen* → *Trotzdem ausführen*
@@ -40,11 +40,11 @@ Fragen, Fehler oder Ideen? Komm auf den **[Discord-Server](https://discord.gg/DE
 - **#bug-reports** zum Melden von Fehlern
 - **#vorschlaege** für neue Funktionen
 
-Fehler kannst du auch als [Issue](https://github.com/DEIN-NAME/SiteClone/issues) melden.
+Fehler kannst du auch als [Issue](https://github.com/basler1337/SiteClone/issues) melden.
 
 ## Website
 
-Mehr Infos und eine interaktive Vorschau findest du auf der Projektseite: DEINE-WEBSITE
+Mehr Infos und eine interaktive Vorschau findest du auf der Projektseite: WEBSITE-BALD
 
 ## Hinweis
 
