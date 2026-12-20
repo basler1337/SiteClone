@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DEIN-NAME/SiteClone/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/DEIN-NAME/SiteClone?color=8b7bff&label=Release"></a>
+  <a href="https://github.com/basler1337/SiteClone/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/basler1337/SiteClone?color=8b7bff&label=Release"></a>
   <img alt="Plattform" src="https://img.shields.io/badge/Windows-10%20%7C%2011-8b7bff">
   <a href="https://discord.gg/DEIN-CODE"><img alt="Discord" src="https://img.shields.io/badge/Discord-Community-5865F2?logo=discord&logoColor=white"></a>
 </p>
