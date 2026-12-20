@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/basler1337/SiteClone/releases"><img alt="Release" src="https://img.shields.io/github/v/release/basler1337/SiteClone?color=8b7bff&label=Release"></a>
   <img alt="Plattform" src="https://img.shields.io/badge/Windows-10%20%7C%2011-8b7bff">
-  <a href="https://discord.gg/DEIN-CODE"><img alt="Discord" src="https://img.shields.io/badge/Discord-Community-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://discord.gg/NAeP4F2DtC"><img alt="Discord" src="https://img.shields.io/badge/Discord-Community-5865F2?logo=discord&logoColor=white"></a>
 </p>
 
 # SiteClone
@@ -34,7 +34,7 @@ SiteClone lädt eine Seite in einem eingebauten Browser (WebView2), zeigt dir so
 
 ## Community und Hilfe
 
-Fragen, Fehler oder Ideen? Komm auf den **[Discord-Server](https://discord.gg/DEIN-CODE)**:
+Fragen, Fehler oder Ideen? Komm auf den **[Discord-Server](https://discord.gg/NAeP4F2DtC)**:
 
 - **#hilfe** für Fragen zur Installation und Nutzung
 - **#bug-reports** zum Melden von Fehlern
